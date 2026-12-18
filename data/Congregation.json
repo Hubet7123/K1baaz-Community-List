@@ -1,0 +1,18 @@
+{
+  "id": 68668045,
+  "name": "Congregation",
+  "author": "Presta",
+  "creators": ["Presta"],
+  "verifier": "Presta",
+  "verification": "https://youtu.be/KVlcdvGYcj0?si=AU5VLtbW3y3qBn_q",
+  "percentToQualify": 100,
+  "password": "No ID",
+  "records": [
+    {
+      "user": "DjuroDark",
+      "link": "https://www.youtube.com/watch?v=DGitOYGsqMA",
+      "percent": 100,
+      "hz": 75
+    }
+  ]
+}
